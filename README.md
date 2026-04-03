@@ -25,4 +25,4 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) to view it.
 
 ## Live Demo
-[View on Vercel](#) ← update this link after deploying
+[[View on Vercel](https://myfavourekitty.vercel.app/)]
